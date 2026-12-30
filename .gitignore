@@ -1,0 +1,43 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Uploaded files
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Root-level test files
+/fake_image.png
+/fake_invoice.pdf
+
